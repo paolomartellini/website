@@ -12,10 +12,7 @@
   ],
   "cv": "https://drive.google.com/file/d/1jlDPqcszn6HVYGhkWwBYBHzJ6_q7FOZl/view",
   "emails": ["paolo.martellini@nyu.edu", "pa.martellini@gmail.com"],
-  "links": [
-    {"label": "NYU Stern", "href": "https://www.stern.nyu.edu/faculty/bio/paolo-martellini"},
-    {"label": "NBER", "href": "https://www.nber.org/people/Paolo_Martellini"}
-  ],
+  "links": [],
   "people": {
     "Guido Menzio": "https://wp.nyu.edu/guido_menzio/",
     "Ludo Visschers": "https://sites.google.com/site/ludosresearch/",
