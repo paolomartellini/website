@@ -26,7 +26,8 @@ link stays the same, so nothing else changes.
 
 **Change text.** Edit `site.json`, then run `python3 build.py`.
 
-Commit and push; GitHub Pages publishes the `main` branch within a minute or two.
+Commit and push to `main`, then publish with `git push origin main:gh-pages`.
+GitHub Pages serves the `gh-pages` branch and updates within a minute or two.
 
 ## Paper file names
 
