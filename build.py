@@ -7,12 +7,19 @@ All content (bio, papers, abstracts, links) lives in site.json.
 The look lives in assets/style.css. This script only joins the two.
 """
 import datetime
+import hashlib
 import html
 import json
 import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent
 esc = html.escape
+
+
+def versioned(path):
+    """Return path?v=<hash of the file>, so browsers refetch a file when it changes."""
+    digest = hashlib.sha256((ROOT / path).read_bytes()).hexdigest()[:8]
+    return f"{path}?v={digest}"
 
 
 def join_names(parts):
@@ -116,7 +123,7 @@ def build():
     intro = "\n".join(f"    <p>{p}</p>" for p in site["intro"])
     cv = ""
     if site.get("cv"):
-        cv = f'    <p>You can download my CV {link(site["cv"], "<strong>here</strong>")}.</p>\n'
+        cv = f'    <p>You can find my CV {link(site["cv"], "<strong>here</strong>")}.</p>\n'
     emails = " | ".join(f'<a href="mailto:{esc(e, quote=True)}">{esc(e)}</a>' for e in site.get("emails", []))
     links = " | ".join(link(l["href"], esc(l["label"])) for l in site.get("links", []))
     contact = ""
@@ -144,7 +151,7 @@ def build():
 <meta property="og:description" content="{desc}">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="{versioned("assets/style.css")}">
 <noscript><style>.paper-abstract[hidden]{{display:block}}.abstract-toggle{{display:none}}</style></noscript>
 </head>
 <body>
@@ -165,7 +172,7 @@ def build():
   <span>&copy; {today.year} {name}</span>
   <span>Last updated {today.strftime("%B %Y")}</span>
 </footer>
-<script src="assets/site.js" defer></script>
+<script src="{versioned("assets/site.js")}" defer></script>
 </body>
 </html>
 """

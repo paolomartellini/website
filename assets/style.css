@@ -106,7 +106,9 @@ h2 {
 
 .profile {
   display: grid;
-  grid-template-columns: 280px minmax(0, 1fr);
+  /* The portrait gives up width (280px down to 200px) before the bio's first
+     sentence has to wrap: 116px = page padding + gap, 700px = that sentence. */
+  grid-template-columns: clamp(200px, calc(100vw - 116px - 700px), 280px) minmax(0, 1fr);
   gap: 44px;
   align-items: start;
 }
@@ -114,12 +116,13 @@ h2 {
 
 .profile-photo img {
   display: block;
-  width: 280px;
-  height: 350px;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
 }
 
-.profile-copy p { margin: 0 0 15px; }
+.profile-copy p { margin: 0 0 15px; text-wrap: pretty; }
 .profile-contact { margin-top: 18px; }
 .profile-contact p { margin: 0 0 7.5px; }
 
