@@ -104,6 +104,10 @@ def build():
     name = esc(site["name"])
     desc = esc(site["description"], quote=True)
     today = datetime.date.today()
+    canonical = ""
+    if site.get("url"):
+        url = esc(site["url"], quote=True)
+        canonical = f'<link rel="canonical" href="{url}">\n<meta property="og:url" content="{url}">\n'
 
     photo = site.get("photo")
     photo_html = ""
@@ -149,7 +153,7 @@ def build():
 <meta property="og:type" content="website">
 <meta property="og:title" content="{name}">
 <meta property="og:description" content="{desc}">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+{canonical}<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{versioned("assets/style.css")}">
 <noscript><style>.paper-abstract[hidden]{{display:block}}.abstract-toggle{{display:none}}</style></noscript>

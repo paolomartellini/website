@@ -1,5 +1,6 @@
 {
   "name": "Paolo Martellini",
+  "url": "https://paolomartellini.com/",
   "description": "Paolo Martellini, Assistant Professor of Economics at NYU Stern and Faculty Research Fellow at the NBER.",
   "photo": {
     "src": "assets/img/paolo-martellini-640.jpg",
@@ -8,7 +9,7 @@
   },
   "intro": [
     "I am an Assistant Professor of Economics at <a href=\"https://www.stern.nyu.edu/faculty/bio/paolo-martellini\">NYU Stern</a> and a Faculty Research Fellow at the <a href=\"https://www.nber.org/people/Paolo_Martellini\">NBER</a>.",
-    "My research is in macroeconomics, labor economics, and urban economics."
+    "I am a macroeconomist."
   ],
   "cv": "cv.pdf",
   "emails": [
