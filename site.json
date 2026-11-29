@@ -112,7 +112,8 @@
           "extra": [
             {
               "label": "Online Appendix",
-              "href": "https://drive.google.com/open?id=125M-pPVG85PITXOLE-0j-nX2h6NivVZm"
+              "href": "papers/local-labor-markets-appendix.pdf",
+              "source_file": "Martellini_OnlineAppendix.pdf"
             }
           ],
           "abstract": "I propose a dynamic spatial equilibrium model that accounts for the heterogeneous labor market experience of workers across US cities. Productivity differentials between large and small cities emerge as an equilibrium outcome due to spatial sorting, increasing returns to scale in job search, and knowledge diffusion through local peer effects. The model delivers testable predictions with respect to selection into and returns to migration, which are supported by the data. I use this framework to quantify the aggregate implications of relaxing zoning regulation in large cities. I show how the resulting relocation of workers affects the size and composition of cities, the return from local interactions, and the spatial distribution of productivity. Failing to account for the impact of housing policy on local productivity would lead to overstating the magnitude of equilibrium income gains by a factor of 3."
