@@ -108,7 +108,7 @@ def build():
             srcset = f' srcset="{esc(photo["src"], quote=True)} 1x, {esc(photo["src2x"], quote=True)} 2x"'
         photo_html = (
             '  <div class="profile-photo">\n'
-            f'    <img src="{esc(photo["src"], quote=True)}"{srcset} width="320" height="400" '
+            f'    <img src="{esc(photo["src"], quote=True)}"{srcset} width="280" height="350" '
             f'alt="{esc(photo["alt"], quote=True)}">\n'
             "  </div>\n"
         )
