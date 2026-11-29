@@ -107,8 +107,9 @@ h2 {
 .profile {
   display: grid;
   /* The portrait gives up width (280px down to 200px) before the bio's first
-     sentence has to wrap: 116px = page padding + gap, 700px = that sentence. */
-  grid-template-columns: clamp(200px, calc(100vw - 116px - 700px), 280px) minmax(0, 1fr);
+     sentence has to wrap: 116px = page padding + gap, 720px = that sentence
+     plus room for a scrollbar. */
+  grid-template-columns: clamp(200px, calc(100vw - 116px - 720px), 280px) minmax(0, 1fr);
   gap: 44px;
   align-items: start;
 }
@@ -205,6 +206,24 @@ footer {
   border-top: 1px solid var(--rule);
   font-size: 0.9rem;
   color: var(--muted);
+}
+
+/* Medium windows: too narrow for the first sentence to fit beside the
+   portrait, so the portrait sits next to the name and the bio runs full width. */
+
+@media (min-width: 761px) and (max-width: 1035px) {
+  .profile:not(.no-photo) {
+    grid-template-columns: 150px minmax(0, 1fr);
+    column-gap: 32px;
+    row-gap: 0;
+    align-items: center;
+  }
+  .profile:not(.no-photo) .profile-copy { display: contents; }
+  .profile:not(.no-photo) .profile-photo { grid-column: 1; grid-row: 1; margin-bottom: 26px; }
+  .profile:not(.no-photo) h1 { grid-column: 2; grid-row: 1; margin: 0 0 26px; }
+  .profile:not(.no-photo) .profile-copy > p,
+  .profile:not(.no-photo) .profile-contact { grid-column: 1 / -1; }
+  .profile:not(.no-photo) .profile-contact { margin-top: 3px; }
 }
 
 /* Small screens */
