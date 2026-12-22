@@ -102,6 +102,19 @@
           "abstract": "This paper develops a spatial equilibrium model of residential sorting and school choice in which catchment areas, admission lotteries, and commuting costs shape each neighborhood’s educational access. Preferences are identified from house-price responses to quasi-experimental boundary redrawings and cross-sectional school attendance by income, skill, and distance. Low-income families prioritize school proximity, while high-income families prioritize peer composition. A place-based school choice expansion and a people-based housing voucher granting access to high-quality schools deliver modest gains to intended beneficiaries, more than offset by losses for other families. Distance partially shields affluent neighborhoods from the first policy, and zoning from the second."
         },
         {
+          "id": "capital-reallocation",
+          "title": "Capital Reallocation and Private Firm Dynamics",
+          "coauthors": [
+            "Anmol Bhandari",
+            "Ellen McGrattan"
+          ],
+          "status": "Revise & Resubmit",
+          "venue": "Journal of Political Economy",
+          "pdf": "papers/capital-reallocation.pdf",
+          "source_file": "BhandariMartelliniMcGrattan_2026.pdf",
+          "abstract": "This paper develops a theory of private firms whose primary business capital is internally created, cannot be rented, and is reallocated through infrequent, indivisible sales. The equilibrium allocation is efficient but exhibits dispersion in marginal products, returns, and transferable shares of business value. U.S. tax data are used to estimate technology parameters and evaluate tax reforms. An undistorted tax system uniformly taxes labor income, business income, and realized gains, while fully expensing purchased and internal investment. Under current tax bases, eliminating capital-gains taxation yields the lowest deadweight loss among a range of simple reforms, by increasing entry and capital reallocation."
+        },
+        {
           "id": "local-labor-markets",
           "title": "Local Labor Markets and Aggregate Productivity",
           "coauthors": [],
@@ -127,17 +140,6 @@
           "pdf": "papers/data-sharing-dynamic-contracts.pdf",
           "source_file": "DovisMartellini_2026.pdf",
           "abstract": "This paper studies optimal information disclosure in dynamic economies with income risk, where an incumbent firm learns about the consumer’s persistent type and its competitors do not. When the incumbent can commit to long-term contracts, optimal disclosure reveals no information. Without commitment, no cross-subsidization is feasible under any disclosure policy due to adverse selection. Partial disclosure is typically optimal, and it implements intertemporal consumption smoothing. We apply the model to credit markets, studying how information sharing should respond to fintech entry, and to health insurance, asking how many firms should have access to a policyholder’s health record."
-        },
-        {
-          "id": "capital-reallocation",
-          "title": "Capital Reallocation and Private Firm Dynamics",
-          "coauthors": [
-            "Anmol Bhandari",
-            "Ellen McGrattan"
-          ],
-          "pdf": "papers/capital-reallocation.pdf",
-          "source_file": "BhandariMartelliniMcGrattan_2026.pdf",
-          "abstract": "This paper develops a theory of private firms whose primary business capital is internally created, cannot be rented, and is reallocated through infrequent, indivisible sales. The equilibrium allocation is efficient but exhibits dispersion in marginal products, returns, and transferable shares of business value. U.S. tax data are used to estimate technology parameters and evaluate tax reforms. An undistorted tax system uniformly taxes labor income, business income, and realized gains, while fully expensing purchased and internal investment. Under current tax bases, eliminating capital-gains taxation yields the lowest deadweight loss among a range of simple reforms, by increasing entry and capital reallocation."
         },
         {
           "id": "delegation-hiring-discrimination",
